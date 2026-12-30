@@ -1,0 +1,19 @@
+{
+  "name": "online-code-fixer",
+  "version": "1.0.0",
+  "description": "Online code fixer: paste code, get it fixed, diffed, reviewed and explained. LLM-powered with a solid local rule-based fallback.",
+  "private": true,
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test test/localFixer.test.mjs"
+  },
+  "engines": {
+    "node": ">=20.12"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
